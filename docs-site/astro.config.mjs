@@ -43,6 +43,8 @@ export default defineConfig({
           content:
             "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y05X9Z4PQJ',{allow_google_signals:false,allow_ad_personalization_signals:false});",
         },
+        // Vercel Web Analytics: cookieless page views, first-party from /_vercel (see the privacy policy).
+        { tag: 'script', attrs: { defer: true, src: '/_vercel/insights/script.js' } },
         { tag: 'meta', attrs: { property: 'og:site_name', content: 'Flecha Browser' } },
         {
           tag: 'link',
