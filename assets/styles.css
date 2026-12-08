@@ -775,7 +775,7 @@ body::before {
 .arc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px 64px; align-items: center; }
 .arc-grid .section-head { margin-bottom: 0; }
 @media (max-width: 960px) { .arc-grid { grid-template-columns: 1fr; } }
-.import-path { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+.import-path { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); }
 .import-path kbd { font-size: 0.85rem; padding: 2px 8px; }
 .migrate {
   display: grid;
